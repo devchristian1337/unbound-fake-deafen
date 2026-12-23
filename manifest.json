@@ -1,0 +1,14 @@
+{
+	"id": "devchristian1337.fake-deafen",
+	"name": "Fake Deafen",
+	"description": "Appear deafened or muted in voice while you still hear everyone.",
+	"authors": [
+		{
+			"name": "devchristian1337",
+			"id": "0"
+		}
+	],
+	"version": "1.0.0",
+	"icon": "HeadphonesIcon",
+	"main": "index.js"
+}
