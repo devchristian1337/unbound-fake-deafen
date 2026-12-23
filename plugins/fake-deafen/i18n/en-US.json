@@ -1,0 +1,15 @@
+{
+	"FAKE_DEAFEN": "Fake Deafen",
+	"FAKE_DEAFEN_SUBTITLE": "Others see you deafened and muted. You still hear everyone.",
+	"FAKE_MUTE": "Fake Mute",
+	"FAKE_MUTE_SUBTITLE": "Others see you muted.",
+	"MIC_WARNING": "Your microphone is still live",
+	"MIC_WARNING_SUBTITLE": "Mute yourself in Discord if nobody should hear you.",
+	"COMMAND_DESC": "Turn Fake Deafen on or off",
+	"TURNED_ON": "Fake Deafen on",
+	"TURNED_OFF": "Fake Deafen off",
+	"TURN_ON": "Turn on Fake Deafen",
+	"TURN_OFF": "Turn off Fake Deafen",
+	"MUTE_MICROPHONE": "Mute microphone",
+	"MUTE_MICROPHONE_SUBTITLE": "Really mutes you while Fake Deafen is on, then restores your microphone."
+}
